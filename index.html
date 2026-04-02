@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Скругление углов CSS</title>
+<style>
+  #simple-radius {
+    width: 300px;
+    height: 100px;
+    border: 1px solid red;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+
+  #background-radius {
+    width: 300px;
+    height: 100px;
+    background-color: #e4f1ed;
+    border-radius: 20px;
+    margin-bottom: 20px;
+  }
+
+  #circle-radius {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    border-radius: 50px;
+    margin-bottom: 20px;
+  }
+
+  #circle-percent {
+    width: 200px;
+    height: 200px;
+    border: 1px solid red;
+    border-radius: 50%;
+    background-color: green;
+    margin-bottom: 20px;
+  }
+
+  #four-corners {
+    width: 300px;
+    height: 100px;
+    border: 1px solid red;
+    border-radius: 10px 20px 30px 40px;
+    margin-bottom: 20px;
+    background-color: green;
+  }
+
+  #two-corners {
+    width: 300px;
+    height: 100px;
+    border: 1px solid red;
+    border-radius: 10px 40px;
+    margin-bottom: 20px;
+    background-color: green;
+  }
+
+  #three-corners {
+    width: 300px;
+    height: 100px;
+    border: 1px solid red;
+    border-radius: 10px 20px 30px;
+    margin-bottom: 20px;
+    background-color: green;
+  }
+
+  #percent-radius {
+    width: 200px;
+    height: 200px;
+    border: 1px solid red;
+    border-radius: 10%;
+    margin-bottom: 20px;
+  }
+</style>
+</head>
+<body>
+  <div id="simple-radius"></div>
+  <div id="background-radius"></div>
+  <div id="circle-radius"></div>
+  <div id="circle-percent"></div>
+  <div id="four-corners"></div>
+  <div id="two-corners"></div>
+  <div id="three-corners"></div>
+  <div id="percent-radius"></div>
+</body>
+</html>
